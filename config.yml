@@ -2,7 +2,7 @@ url: https://btdstudio.dev
 title: btdstudio
 subtitle: Plan it in folders. Build it in folders.
 author: btdstudio
-description: Three small CLIs for spec-first, AI-assisted software work. Plan and build with daiku in Rust, and generate apps and sites with the Go tools kumi and hanga.
+description: Three small Go CLIs for spec-first, AI-assisted software work. Plan and build in daiku, and generate apps and sites with kumi and hanga.
 copyright_year: 2026
 
 root: /

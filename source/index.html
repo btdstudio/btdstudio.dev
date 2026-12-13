@@ -4,11 +4,11 @@ layout: default
 <section class="hero">
   <div class="wrap">
     <h1>Plan it in folders. Build it in folders.</h1>
-    <p class="lede">btdstudio is three small CLIs for spec-first, AI-assisted software work: daiku in Rust, and kumi and hanga in Go. The filesystem is the architecture, your approvals are the gates, and any AI harness can follow along. So can you, without one.</p>
+    <p class="lede">btdstudio is three small Go CLIs for spec-first, AI-assisted software work. The filesystem is the architecture, your approvals are the gates, and any AI harness can follow along. So can you, without one.</p>
     <div class="hero-install">
-      <div class="cmd" data-copy="curl --proto '=https' --tlsv1.2 -LsSf https://github.com/btdstudio/daiku/releases/latest/download/daiku-cli-installer.sh | sh"><code>curl --proto '=https' --tlsv1.2 -LsSf https://<wbr>github.com/<wbr>btdstudio/<wbr>daiku/<wbr>releases/<wbr>latest/<wbr>download/<wbr>daiku-cli-installer.sh | sh</code></div>
+      <div class="cmd" data-copy="curl --proto '=https' --tlsv1.2 -fsSL https://github.com/btdstudio/daiku/releases/latest/download/install.sh | sh"><code>curl --proto '=https' --tlsv1.2 -fsSL https://<wbr>github.com/<wbr>btdstudio/<wbr>daiku/<wbr>releases/<wbr>latest/<wbr>download/<wbr>install.sh | sh</code></div>
     </div>
-    <p class="note">The daiku installer supports macOS and Linux; Windows instructions and release archives are on GitHub. kumi and hanga still install with Go.</p>
+    <p class="note">For macOS and Linux. Windows has a PowerShell installer, and every platform has release archives, on GitHub. kumi and hanga install with <code>go install</code>.</p>
   </div>
 </section>
 
@@ -40,7 +40,7 @@ layout: default
 <span class="d">scaffolded daiku workspace in acme</span>
 <span class="p">$</span> daiku repo add webapp git@github.com:acme/webapp.git \
     --path ~/src/webapp
-<span class="d">added webapp — commit REPOS.json to share it</span>
+<span class="d">added webapp; commit REPOS.json to share it</span>
 <span class="p">$</span> daiku change new "Customer accounts" --repo webapp
 <span class="d">created room plan/
 created change 1-customer-accounts (source #1)
@@ -119,7 +119,7 @@ builds:
   * S-0001  implement in-progress</span></code></pre>
       </article>
     </div>
-    <p class="note">Real output from daiku v0.8.0, with scaffold lines trimmed and paths shortened. Comments mark manual steps.</p>
+    <p class="note">Real output from daiku v0.10.0, with scaffold lines trimmed and paths shortened. Comments mark manual steps.</p>
   </div>
 </section>
 
@@ -138,7 +138,7 @@ builds:
           <li>Tickets as markdown, which an agent can sync with your PM tool</li>
           <li>Approvals committed to git, so they survive a clone</li>
         </ul>
-        <div class="cmd" data-copy="curl --proto '=https' --tlsv1.2 -LsSf https://github.com/btdstudio/daiku/releases/latest/download/daiku-cli-installer.sh | sh"><code>curl --proto '=https' --tlsv1.2 -LsSf https://<wbr>github.com/<wbr>btdstudio/<wbr>daiku/<wbr>releases/<wbr>latest/<wbr>download/<wbr>daiku-cli-installer.sh | sh</code></div>
+        <div class="cmd" data-copy="curl --proto '=https' --tlsv1.2 -fsSL https://github.com/btdstudio/daiku/releases/latest/download/install.sh | sh"><code>curl --proto '=https' --tlsv1.2 -fsSL https://<wbr>github.com/<wbr>btdstudio/<wbr>daiku/<wbr>releases/<wbr>latest/<wbr>download/<wbr>install.sh | sh</code></div>
         <a class="sheet-link" href="https://github.com/btdstudio/daiku">Read the daiku docs on GitHub</a>
       </article>
 
@@ -203,7 +203,7 @@ builds:
     <div class="close-box">
       <h2>Start with a plan.</h2>
       <div class="hero-install">
-        <div class="cmd" data-copy="curl --proto '=https' --tlsv1.2 -LsSf https://github.com/btdstudio/daiku/releases/latest/download/daiku-cli-installer.sh | sh"><code>curl --proto '=https' --tlsv1.2 -LsSf https://<wbr>github.com/<wbr>btdstudio/<wbr>daiku/<wbr>releases/<wbr>latest/<wbr>download/<wbr>daiku-cli-installer.sh | sh</code></div>
+        <div class="cmd" data-copy="curl --proto '=https' --tlsv1.2 -fsSL https://github.com/btdstudio/daiku/releases/latest/download/install.sh | sh"><code>curl --proto '=https' --tlsv1.2 -fsSL https://<wbr>github.com/<wbr>btdstudio/<wbr>daiku/<wbr>releases/<wbr>latest/<wbr>download/<wbr>install.sh | sh</code></div>
         <div class="cmd" data-copy="daiku init my-workspace"><code>daiku init my-workspace</code></div>
       </div>
     </div>
